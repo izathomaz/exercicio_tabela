@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+table{
+    border-collapse: collapse;
+}
+th:nth-child(1){
+    background-color: rgba(230, 230, 230, 0.882);
+    color: black;
+}
+th:nth-child(2) {
+    background-color: #555C66;
+    color: #ffffff;
+}
+td:nth-child(3) {
+    background-color: #d9dddd;
+    color: #ffffff;
+}
+th:nth-child(3){
+    background-color: rgb(227, 67, 67);
+    color: white;
+}
+th:nth-child(4){
+    background-color: rgb(132, 232, 112);
+    color: white;
+}
+th, td{
+    padding: 20px;
+    border: 1px rgba(215, 215, 215, 0.581) solid;
+    min-width: 45px;
+}
+button {
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: 0.3s;
+}
+.card-button1{
+    color: rgb(95, 0, 173);
+    border: 1px rgb(209, 209, 209) solid;
+    background-color: white;
+}
+.card-button2{
+    color: rgb(255, 255, 255);
+    border: 1px rgb(209, 209, 209) solid;
+    background-color: rgb(227, 67, 67);
+}
